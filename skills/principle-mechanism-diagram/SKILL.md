@@ -23,7 +23,7 @@ for illustration scale, not eyebrow-tag scale.
 
 ## Why this exists
 
-Every Principles article on Field Notes is built on a real, cited academic study — that's the site's whole credibility model (see `behavioural-principle-article` skill: citation, methodology critique, paraphrase-tagged excerpts, no invented data presented as real). A hand-drawn mechanism diagram filling an empty illustration slot inherits that same obligation: it isn't a free illustrative sketch, it's a claim about what a specific cited study found, rendered visually. Three ways that claim can go quietly wrong all happened in one review cycle on this site and had to be corrected:
+Every Principles article on Field Notes is built on a real, cited academic study. Load `full-paper-digest` and read that paper in full before drawing. The site's credibility model is citation, methodology critique, tagged excerpts, and no invented data presented as real (see `behavioural-principle-article`). A hand-drawn mechanism diagram filling an empty illustration slot inherits that same obligation: it isn't a free illustrative sketch, it's a claim about what a specific cited study found, rendered visually. Three ways that claim can go quietly wrong all happened in one review cycle on this site and had to be corrected:
 
 1. **Source substitution** — drawing the site's own worked example (an experiment blueprint, a hypothetical scenario) instead of the principle's actual seminal cited paper.
 2. **Generic-object drift** — drawing a plausible-sounding invented scenario instead of the literal real-world object or setting the cited study used.

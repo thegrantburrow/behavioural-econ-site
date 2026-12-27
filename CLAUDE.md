@@ -17,14 +17,14 @@ plus original case studies. Full context: `PROJECT-BRIEF.md`.
 - Skills live in `skills/` (canonical). Symlinked into `.claude/skills/` and
   `.cursor/skills/` for Claude/Cursor discovery. Use them instead of
   improvising structure. Full set: `authentic-voice`, `smokehouse`,
+  `full-paper-digest`, `behavioural-principle-article`,
   `experiment-blueprint`, `field-session`, `science-behind-article`,
   `special-report`, `natural-experiment-breakdown`,
   `principle-mechanism-diagram`, `spotted-in-the-wild`,
   `live-interactive-session`, `oscarfinch-feedback-html`,
-  `article-to-linkedin`. (`behavioural-principle-article` and
-  `design-options-review` are still referenced by other skills but are not
-  present as skill folders in this repo yet; `oscarfinch-feedback-html` is the
-  standing HTML options-review format.)
+  `article-to-linkedin`. (`design-options-review` is still referenced by
+  other skills but is not present as a skill folder in this repo yet;
+  `oscarfinch-feedback-html` is the standing HTML options-review format.)
 - **Grok Bot:** install once in Cursor Agent chat with
   `/add-plugin thegrantburrow/behavioural-econ-site`, then enable
   **field-notes** on the Bot under Settings → Plugins → Yours. Do not run
@@ -39,6 +39,23 @@ plus original case studies. Full context: `PROJECT-BRIEF.md`.
   represent the site's look. Confirm which system actually applies before
   writing SVG; don't default to whichever reference file is closest at
   hand.
+
+## Standing policy: read the full cited paper before writing or editing
+
+Every cited behavioural science or economics paper has to be read in full
+before a piece is written or revised. The Drive archive is
+`grantburrow.com papers`
+(`https://drive.google.com/drive/folders/1J3Vn4LrnVHVOUgFLl1d2xpSW0kM--eom`).
+Find a paper through `references/catalog.md` or the Drive index in
+`00 Start here`, not by scrolling the flat PDF list.
+Load `skills/full-paper-digest/SKILL.md` with the content-type skill.
+An abstract, a secondary summary, or a matching PDF filename is not a
+substitute for the paper body. Confirm the PDF is the paper it claims to
+be: on 2026-12-27 the Drive file named as Thaler and Benartzi (2004)
+Save More Tomorrow was a different paper, and the live write-up had the
+wrong denominator (162 joiners treated as the offered group) and the
+wrong retention figure (78% instead of 80%). Do not commit those PDFs
+to this repo.
 
 ## Standing policy: light/dark toggle on every HTML artifact
 
