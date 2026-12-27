@@ -46,6 +46,8 @@ Every cited behavioural science or economics paper has to be read in full
 before a piece is written or revised. The Drive archive is
 `grantburrow.com papers`
 (`https://drive.google.com/drive/folders/1J3Vn4LrnVHVOUgFLl1d2xpSW0kM--eom`).
+Find a paper through `references/catalog.md` or the Drive index in
+`00 Start here`, not by scrolling the flat PDF list.
 Load `skills/full-paper-digest/SKILL.md` with the content-type skill.
 An abstract, a secondary summary, or a matching PDF filename is not a
 substitute for the paper body. Confirm the PDF is the paper it claims to

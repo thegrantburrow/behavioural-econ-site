@@ -19,6 +19,15 @@ Primary archive: Google Drive folder **grantburrow.com papers**
 
 Each file is named `{Site piece} - {Author} ({Year}) {Short title}.pdf`.
 
+Find a paper through the organised index, not by scrolling the flat Drive list:
+
+- Drive start folder: `00 Start here`
+- Drive index: `00 Start here: find a cited paper`
+- Repo catalog: `references/catalog.md`, `references/catalog.json`
+- Local search page: `references/find-a-paper.html`
+
+The index groups papers the same way the site does: Principles by the six categories, then Field Sessions, Experiments, and Reading the Research.
+
 Do not commit those PDFs into this public repo. They are working copies for reading and fact-checking. If a needed paper is missing from Drive, get a complete full-text copy from the author's page, a university mirror, NBER, or another lawful full-text host, read that, and say so. Never treat a JSTOR cover sheet, a one-page scan, or a mismatched PDF as the paper.
 
 ## The rule
