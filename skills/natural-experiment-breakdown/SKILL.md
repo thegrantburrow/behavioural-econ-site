@@ -34,7 +34,7 @@ This content type deliberately reuses Science Behind's existing global CSS class
 
 ## Research discipline, same obligation as everywhere else on the site
 
-- Use WebSearch to find and verify the actual study before drafting. Academic paper hosts (`nber.org`, `bfi.uchicago.edu`, `papers.ssrn.com`, `ideas.repec.org`, `semanticscholar.org`, `fieldexperiments.com`, and similar) are frequently blocked by this environment's network egress policy (`EGRESS_BLOCKED`). When WebFetch fails on the primary source, that's expected, not a reason to guess: rely on WebSearch's own snippet-level detail, tag every finding `Paraphrased`, and say plainly in the entry's `.sb-sources` block that the paper sat behind network restrictions.
+- Load `full-paper-digest` and read the full paper before drafting. The Drive archive `grantburrow.com papers` is the first place to look. Use WebSearch only when that archive has no usable copy. If the full text still cannot be read, tag every finding `Paraphrased` and say so plainly in `.sb-sources`. Do not treat an abstract or a public summary as the paper.
 - Never invent a number, a sample size, or a p-value to make a finding sound more precise than what was actually found. If a real number can't be verified, describe the finding qualitatively and disclose the gap rather than fabricating specificity.
 - A study still marked "working paper" rather than peer-reviewed is fine to feature, this content type is explicitly about interesting identification strategies, not only settled consensus, but the `.sb-split` "can't rule out" column must say so, every time, not just for a first flagship entry.
 

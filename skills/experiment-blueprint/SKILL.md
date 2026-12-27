@@ -96,3 +96,7 @@ Not `—`, not `&mdash;`, not `&#8212;`. Use a period, colon, comma, or parenthe
 5. **When treatments need to work across more than one real-world context** (e.g. the same four prompts adapted for a phone appointment and an in-branch appointment), design and get each treatment approved once, in its primary context, before adapting it to the second context. Adapting an approved, root-cause-fixed treatment to a new context is a much smaller, lower-risk edit than designing and fixing tone problems in both contexts simultaneously.
 
 **Applying it to a new mechanism.** This process is mechanism-agnostic: it was developed for Implementation Intentions treatments, and the same five steps apply to designing Operational Transparency treatments, or any future principle's set of candidate treatments. Build the candidates as real rendered options first, get binary feedback, diagnose root causes behind any "needs work" comment rather than patching the flagged phrase, republish in place until approved, then promote to a real experiment arm.
+
+## Read the source paper in full
+
+Load `full-paper-digest` before writing the Theory block. The experiment inherits the source study's actual mechanism, sample, and limits. An abstract or a previous site paraphrase is how mechanism drift starts. Confirm the Drive PDF is the paper it claims to be, then write the Theory block from that reading.

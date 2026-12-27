@@ -47,6 +47,8 @@ In that Bot's composer, type `/` and confirm you see skills such as:
 - `special-report`
 - `smokehouse`
 - `authentic-voice`
+- `full-paper-digest`
+- `behavioural-principle-article`
 - `spotted-in-the-wild`
 - `live-interactive-session`
 - `natural-experiment-breakdown`

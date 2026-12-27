@@ -218,6 +218,7 @@ This matters because it isn't just a wording problem, one that a stronger impera
 ## Voice and rigor, same as everywhere else on the site
 
 - **No em dashes**, anywhere a participant or reader sees text: the tool's own copy, the site page, the QR labels.
+- **Load `full-paper-digest` and read the founding paper in full** before locking the paradigm, the anchors, or the comparison numbers. A live session that drifts from the published design is no longer a replication.
 - **Never fabricate the real-world answer, or a historical study's real numbers.** Verify the fact's true value (the UN-Africa percentage, or whatever the next session's fact is) the same way any other citation on this site gets verified, and if you show a founding study's own result for comparison, cite it accurately rather than rounding it into something tidier.
 - **State trade-offs plainly, don't silently pick one and hope nobody asks.** "No live cross-device tally" is a real, stated limitation of the default build, not something to gloss over in the page copy. The one time this pilot didn't do that (assuming a claude.ai share link would grant write access to strangers) is exactly why the whole approach got rebuilt.
 

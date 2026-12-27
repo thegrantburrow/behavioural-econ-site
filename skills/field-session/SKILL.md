@@ -7,7 +7,7 @@ description: Use this skill whenever the user shares photos, notes, or a recap o
 
 ## Why this exists
 
-Field Sessions are a different content type from the site's Principles catalog: personal, first-person write-ups of real talks/workshops where the site owner put behavioural-economics mechanisms in front of an actual room, told honestly as a recap rather than dressed up as research. The first one (Airds High School, a school money-literacy talk) established the format. Every new session needs to hit the same shape and reuse the same visual system, or `sessions.html` starts reading like several different projects glued together instead of one running body of work.
+Field Sessions are a different content type from the site's Principles catalog: personal, first-person write-ups of real talks/workshops where the site owner put behavioural-economics mechanisms in front of an actual room, told honestly as a recap rather than dressed up as research. The first one (Airds High School, a school money-literacy talk) established the format. Every new session needs to hit the same shape and reuse the same visual system, or `sessions.html` starts reading like several different projects glued together instead of one running body of work. If the recap cites a study, load `full-paper-digest` and read that paper in full before restating its finding.
 
 ## Failure mode: badging a personal encounter as a talk
 
