@@ -30,7 +30,9 @@ Do not commit the PDFs here. They are for private reading and fact-checking.
 
 ## Known archive gaps, checked 2026-12-27
 
-- `Smart Defaults (Save More Tomorrow) - Thaler (2004)...pdf` is the wrong paper. Use a complete copy of Thaler and Benartzi (2004) until Drive is replaced.
-- Seminal papers missing from the Drive folder: Lord, Ross and Lepper (1979); Kahneman and Tversky (1979) Prospect Theory; Loewenstein (1994) The Psychology of Curiosity.
-- Thin or unreadable copies that still need a complete full-text file: Tversky and Kahneman (1974) on the Drive copy (scanned), Gollwitzer and Sheeran (2006), Karlsson, Loewenstein and Seppi (2009), Huber, Payne and Puto (1983), Haney, Banks and Zimbardo (1973), Rauscher, Shaw and Ky (1993).
-- Hyndman and Bisin's 2026 Ariely-Wertenbroch replication is cited on the site and is not in the Drive folder.
+UTS library refetch still needs a signed-in session. Open full-text replacements were added to the same Drive folder. The original thin or mismatched files are still there, so use the replacement filenames.
+
+- Smart Defaults: the original Thaler 2004 Drive file is the wrong paper. Use `Smart Defaults (Save More Tomorrow) - Thaler (2004) Save More Tomorrow Using Behavioral Economics to Increase Employee Saving - full text replacement.pdf`.
+- Added full texts: Lord, Ross and Lepper (1979); Kahneman and Tversky (1979); Loewenstein (1994), split across two files; Hyndman and Bisin (2026).
+- Replacement copies: Tversky and Kahneman (1974); Gollwitzer and Sheeran (2006); Karlsson, Loewenstein and Seppi (2009); Huber and Puto (1983); Haney, Banks and Zimbardo (1973), split across two files; Rauscher, Shaw and Ky (1993).
+- Still mismatched in the original Drive set: Watts (2018) is a response paper, not the Psychological Science article; the CHECC Drive file is the parent-incentive study, NBER 21477, not the preschool paper NBER 27913; Logg (2019) Drive file is the 2017 solo working paper; Lee (2025) Drive file is a different paper; Lewis (2015) Drive file is the 2013 NBER working paper.

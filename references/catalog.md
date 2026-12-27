@@ -523,14 +523,12 @@ This index is the findable structure until those files can be moved into matchin
 
 ## Missing or needs a better copy
 
-- Lord, Ross and Lepper (1979), Biased Assimilation. Not in the Drive folder.
-- Kahneman and Tversky (1979), Prospect Theory. Not in the Drive folder.
-- Loewenstein (1994), The Psychology of Curiosity. Not in the Drive folder.
-- Thaler and Benartzi (2004), Save More Tomorrow. The Drive file with this name is the wrong paper.
-- Hyndman and Bisin (2026), Ariely-Wertenbroch replication. Not in the Drive folder.
-- Tversky and Kahneman (1974), Judgment under Uncertainty. Drive copy is a scan and needs checking.
-- Gollwitzer and Sheeran (2006). Drive copy has almost no extractable text.
-- Karlsson, Loewenstein and Seppi (2009), Ostrich Effect. Drive copy has no text layer.
-- Huber, Payne and Puto (1983), Similarity Effect. Drive copy has no text layer.
-- Haney, Banks and Zimbardo (1973). Drive copy has no text layer.
-- Rauscher, Shaw and Ky (1993). Drive copy is a one-page stub.
+Replacement files were added to the same Drive folder on 2026-12-27. The original files below are still in the folder.
+
+- Lord, Ross and Lepper (1979): use `Biased Assimilation - Lord (1979) Biased Assimilation and Attitude Polarization - full text.pdf`.
+- Kahneman and Tversky (1979): use `Probability Weighting - Kahneman (1979) Prospect Theory An Analysis of Decision under Risk.pdf`.
+- Loewenstein (1994): use the two `Curiosity Gap - Loewenstein (1994)` replacement files.
+- Thaler and Benartzi (2004): the original filename is the wrong paper. Use the file ending `full text replacement.pdf`.
+- Hyndman and Bisin (2026): use `Precommitment Devices (the Ulysses Contract) - Hyndman (2026) Replication of Procrastination Deadlines and Performance.pdf`.
+- Tversky and Kahneman (1974), Gollwitzer and Sheeran (2006), Karlsson, Loewenstein and Seppi (2009), Huber and Puto (1983), Haney, Banks and Zimbardo (1973), and Rauscher, Shaw and Ky (1993): use the replacement files whose titles say `full text` or `full text replacement`.
+- Still the wrong paper under the original filename: Watts (2018) marshmallow replication, the CHECC Drive file, Logg (2019), Lee (2025), and Lewis (2015).
