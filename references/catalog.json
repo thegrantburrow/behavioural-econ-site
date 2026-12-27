@@ -1,7 +1,7 @@
 {
   "drive_folder": "https://drive.google.com/drive/folders/1J3Vn4LrnVHVOUgFLl1d2xpSW0kM--eom",
   "generated": "2026-12-27",
-  "paper_count": 196,
+  "paper_count": 214,
   "papers": [
     {
       "section": "01 Principles",
@@ -63,7 +63,7 @@
       "section": "01 Principles",
       "group": "Choice Architecture",
       "piece": "Not Enough Choice",
-      "title": "Not Enough Choice - Gu\u00e9guen (2000) Evocation of Freedom and Compliance The \u2018But You Are Free.pdf",
+      "title": "Not Enough Choice - Guéguen (2000) Evocation of Freedom and Compliance The ‘But You Are Free.pdf",
       "drive_id": "1W_el74KxFCaMs7ZgfzWwygbgAgbFYig_",
       "url": "https://drive.google.com/file/d/1W_el74KxFCaMs7ZgfzWwygbgAgbFYig_/view"
     },
@@ -135,7 +135,7 @@
       "section": "01 Principles",
       "group": "Choice Architecture",
       "piece": "Smart Defaults (Save More Tomorrow)",
-      "title": "Smart Defaults (Save More Tomorrow) - Thaler (2004) Save More Tomorrow\u2122 Using Behavioral Economics to Increase Employee Saving.pdf",
+      "title": "Smart Defaults (Save More Tomorrow) - Thaler (2004) Save More Tomorrow™ Using Behavioral Economics to Increase Employee Saving.pdf",
       "drive_id": "1L4TvOvntGNKY57e5xJEHX4DskeN9sHWW",
       "url": "https://drive.google.com/file/d/1L4TvOvntGNKY57e5xJEHX4DskeN9sHWW/view"
     },
@@ -359,7 +359,7 @@
       "section": "01 Principles",
       "group": "Judgment and Memory",
       "piece": "Hindsight Bias",
-      "title": "Hindsight Bias - Fischhoff (1975) Hindsight \u2260 Foresight The Effect of Outcome Knowledge on Judgment Under Uncertainty.pdf",
+      "title": "Hindsight Bias - Fischhoff (1975) Hindsight ≠ Foresight The Effect of Outcome Knowledge on Judgment Under Uncertainty.pdf",
       "drive_id": "1RbI4lsUvzc3m-y4Xles3rj5V-9ctN5Bu",
       "url": "https://drive.google.com/file/d/1RbI4lsUvzc3m-y4Xles3rj5V-9ctN5Bu/view"
     },
@@ -471,7 +471,7 @@
       "section": "01 Principles",
       "group": "Judgment and Memory",
       "piece": "Peak-End Rule (& Duration Neglect)",
-      "title": "Peak-End Rule (& Duration Neglect) - Redelmeier (1996) Patients\u2019 Memories of Painful Medical Treatments Real-Time and Retrospective Evaluations of Two Minimally Invasive Procedures.pdf",
+      "title": "Peak-End Rule (& Duration Neglect) - Redelmeier (1996) Patients’ Memories of Painful Medical Treatments Real-Time and Retrospective Evaluations of Two Minimally Invasive Procedures.pdf",
       "drive_id": "1bXF67tD-1DpbdqDNP5_3cpDsrkSuoNPL",
       "url": "https://drive.google.com/file/d/1bXF67tD-1DpbdqDNP5_3cpDsrkSuoNPL/view"
     },
@@ -511,7 +511,7 @@
       "section": "01 Principles",
       "group": "Judgment and Memory",
       "piece": "Spillovers",
-      "title": "Spillovers - Cr\u00e9pon (2013) Do Labor Market Policies Have Displacement Effects Evidence from a Clustered Randomized Experiment.pdf",
+      "title": "Spillovers - Crépon (2013) Do Labor Market Policies Have Displacement Effects Evidence from a Clustered Randomized Experiment.pdf",
       "drive_id": "19lzMgd9PcmBt0atQKjOhq24DXvuo8k-s",
       "url": "https://drive.google.com/file/d/19lzMgd9PcmBt0atQKjOhq24DXvuo8k-s/view"
     },
@@ -519,7 +519,7 @@
       "section": "01 Principles",
       "group": "Judgment and Memory",
       "piece": "Survivorship Bias",
-      "title": "Survivorship Bias - Mangel (1984) Abraham Wald\u2019s Work on Aircraft Survivability.pdf",
+      "title": "Survivorship Bias - Mangel (1984) Abraham Wald’s Work on Aircraft Survivability.pdf",
       "drive_id": "1H_treKyXN0KRmFhgfAp5ihfySbKGfiE9",
       "url": "https://drive.google.com/file/d/1H_treKyXN0KRmFhgfAp5ihfySbKGfiE9/view"
     },
@@ -1570,6 +1570,150 @@
       "title": "Your Roadmap Has A Phase 2 - Karlan (2016) Getting to the Top of Mind How Reminders Increase Saving.pdf",
       "drive_id": "1NUdKbfPRppRI-EJcSZFzvPTXoU9idLXR",
       "url": "https://drive.google.com/file/d/1NUdKbfPRppRI-EJcSZFzvPTXoU9idLXR/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Judgment and Memory",
+      "piece": "Anchoring",
+      "title": "Anchoring - Tversky (1974) Judgment under Uncertainty Heuristics and Biases - full text replacement.pdf",
+      "drive_id": "1LT-kbGUl5LiRTxsei-2kjpeAmzmf0HrR",
+      "url": "https://drive.google.com/file/d/1LT-kbGUl5LiRTxsei-2kjpeAmzmf0HrR/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Pricing and Value",
+      "piece": "Probability Weighting",
+      "title": "Probability Weighting - Kahneman (1979) Prospect Theory An Analysis of Decision under Risk.pdf",
+      "drive_id": "1JtVPs4eNVKapnpZ4fHnpG_tHgHp0d2nE",
+      "url": "https://drive.google.com/file/d/1JtVPs4eNVKapnpZ4fHnpG_tHgHp0d2nE/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Choice Architecture",
+      "piece": "Smart Defaults (Save More Tomorrow)",
+      "title": "Smart Defaults (Save More Tomorrow) - Thaler (2004) Save More Tomorrow Using Behavioral Economics to Increase Employee Saving - full text replacement.pdf",
+      "drive_id": "1_iGfI-oP1ZJqJ59g8df7RuBN71bvpI0A",
+      "url": "https://drive.google.com/file/d/1_iGfI-oP1ZJqJ59g8df7RuBN71bvpI0A/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Motivation and Goals",
+      "piece": "Implementation Intentions (If-Then Planning)",
+      "title": "Implementation Intentions (If-Then Planning) - Gollwitzer (2006) Implementation Intentions and Goal Achievement A Meta-Analysis of Effects and Processes - full text replacement.pdf",
+      "drive_id": "1bGIpq2xE-tKt8E-emODvuWAMSHsQWT0I",
+      "url": "https://drive.google.com/file/d/1bGIpq2xE-tKt8E-emODvuWAMSHsQWT0I/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Motivation and Goals",
+      "piece": "Precommitment Devices (the Ulysses Contract)",
+      "title": "Precommitment Devices (the Ulysses Contract) - Hyndman (2026) Replication of Procrastination Deadlines and Performance.pdf",
+      "drive_id": "1iw3J_-N3Dx0GuYFado1yoBiXwA2OU74U",
+      "url": "https://drive.google.com/file/d/1iw3J_-N3Dx0GuYFado1yoBiXwA2OU74U/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Judgment and Memory",
+      "piece": "Biased Assimilation",
+      "title": "Biased Assimilation - Lord (1979) Biased Assimilation and Attitude Polarization - full text.pdf",
+      "drive_id": "1P2tHdQMITraNYKq29lHVDqkRoMokpCfb",
+      "url": "https://drive.google.com/file/d/1P2tHdQMITraNYKq29lHVDqkRoMokpCfb/view"
+    },
+    {
+      "section": "05 Reading the Research",
+      "group": "The Test Was Real. The Conclusion Wasn't.",
+      "piece": "The Test Was Real. The Conclusion Wasn't.",
+      "title": "Small Sample Big Claim - Rauscher (1993) Music and Spatial Task Performance - full text replacement.pdf",
+      "drive_id": "1EgbAt2IdeIbj8pLhvedFQjEo-J11unri",
+      "url": "https://drive.google.com/file/d/1EgbAt2IdeIbj8pLhvedFQjEo-J11unri/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Choice Architecture",
+      "piece": "Similarity Effect",
+      "title": "Similarity Effect - Huber (1983) Market Boundaries and Product Choice - full text replacement.pdf",
+      "drive_id": "1nMQmdqwBKzh3T9lv87MS9XMdrmcLgWze",
+      "url": "https://drive.google.com/file/d/1nMQmdqwBKzh3T9lv87MS9XMdrmcLgWze/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Judgment and Memory",
+      "piece": "Ostrich Effect",
+      "title": "Ostrich Effect - Karlsson (2009) The Ostrich Effect Selective Attention to Information - full text replacement.pdf",
+      "drive_id": "1Am3wmWrMLvnT2kD6w8-r8eOSQyG5fd28",
+      "url": "https://drive.google.com/file/d/1Am3wmWrMLvnT2kD6w8-r8eOSQyG5fd28/view"
+    },
+    {
+      "section": "05 Reading the Research",
+      "group": "The Test Was Real. The Conclusion Wasn't.",
+      "piece": "The Test Was Real. The Conclusion Wasn't.",
+      "title": "Small Sample Big Claim - Haney (1973) Study of Prisoners and Guards in a Simulated Prison - full text part 1 of 2.pdf",
+      "drive_id": "1cWEDJn3R9Rzza9xUmMgIsZWIq_F0gdky",
+      "url": "https://drive.google.com/file/d/1cWEDJn3R9Rzza9xUmMgIsZWIq_F0gdky/view"
+    },
+    {
+      "section": "05 Reading the Research",
+      "group": "The Test Was Real. The Conclusion Wasn't.",
+      "piece": "The Test Was Real. The Conclusion Wasn't.",
+      "title": "Small Sample Big Claim - Haney (1973) Study of Prisoners and Guards in a Simulated Prison - full text part 2 of 2.pdf",
+      "drive_id": "1jFvx_uCEKleW7XiT1hSb7_9S2awnwLdT",
+      "url": "https://drive.google.com/file/d/1jFvx_uCEKleW7XiT1hSb7_9S2awnwLdT/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Motivation and Goals",
+      "piece": "Curiosity Gap",
+      "title": "Curiosity Gap - Loewenstein (1994) The Psychology of Curiosity - full text part 1 of 2.pdf",
+      "drive_id": "1iD2BEZP4_hoYZG7k9RVDRhjxtYryAsI3",
+      "url": "https://drive.google.com/file/d/1iD2BEZP4_hoYZG7k9RVDRhjxtYryAsI3/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Motivation and Goals",
+      "piece": "Curiosity Gap",
+      "title": "Curiosity Gap - Loewenstein (1994) The Psychology of Curiosity - full text part 2 of 2.pdf",
+      "drive_id": "1kj2Djgnrm_zWMuqWuv7Hli_a2W9g2bOb",
+      "url": "https://drive.google.com/file/d/1kj2Djgnrm_zWMuqWuv7Hli_a2W9g2bOb/view"
+    },
+    {
+      "section": "05 Reading the Research",
+      "group": "The Test Was Real. The Conclusion Wasn't.",
+      "piece": "The Test Was Real. The Conclusion Wasn't.",
+      "title": "Small Sample Big Claim - Watts (2018) Revisiting the Marshmallow Test - full text replacement.txt",
+      "drive_id": "1F83MzMVCC846mnPTwmchGN3Ec9maa5Y-",
+      "url": "https://drive.google.com/file/d/1F83MzMVCC846mnPTwmchGN3Ec9maa5Y-/view"
+    },
+    {
+      "section": "05 Reading the Research",
+      "group": "AI Gets Over-Trusted Until It Errs Once",
+      "piece": "AI Gets Over-Trusted Until It Errs Once",
+      "title": "AI Over Trusted Then Under Trusted - Logg (2019) Algorithm Appreciation People Prefer Algorithmic to Human Judgment - full text replacement.txt",
+      "drive_id": "10y9lV4j0NTctlL2zEAsfTt82nPPrgEkf",
+      "url": "https://drive.google.com/file/d/10y9lV4j0NTctlL2zEAsfTt82nPPrgEkf/view"
+    },
+    {
+      "section": "05 Reading the Research",
+      "group": "AI Gets Over-Trusted Until It Errs Once",
+      "piece": "AI Gets Over-Trusted Until It Errs Once",
+      "title": "AI Over Trusted Then Under Trusted - Lee (2025) The Impact of Generative AI on Critical Thinking - full text replacement.txt",
+      "drive_id": "1A6V_eYMaf3PXu1QSCJ44XP4FINg8RhXy",
+      "url": "https://drive.google.com/file/d/1A6V_eYMaf3PXu1QSCJ44XP4FINg8RhXy/view"
+    },
+    {
+      "section": "05 Reading the Research",
+      "group": "Not Testing Is Still a Bet",
+      "piece": "Not Testing Is Still a Bet",
+      "title": "Not Testing Is Still A Bet - Lewis (2015) The Unfavorable Economics of Measuring the Returns to Advertising - full text replacement.txt",
+      "drive_id": "1WjJpMyGWITRD5wSBlGzwEpa11edmBq-I",
+      "url": "https://drive.google.com/file/d/1WjJpMyGWITRD5wSBlGzwEpa11edmBq-I/view"
+    },
+    {
+      "section": "01 Principles",
+      "group": "Judgment and Memory",
+      "piece": "Chef or the Ingredients",
+      "title": "Chef or the Ingredients - Fryer Levitt List Samek (2020) Introducing CogX CHECC preschool - full text replacement.txt",
+      "drive_id": "1gmYfDD61Xl43QWmLfhlElNZbIHtfdoM7",
+      "url": "https://drive.google.com/file/d/1gmYfDD61Xl43QWmLfhlElNZbIHtfdoM7/view"
     }
   ]
 }

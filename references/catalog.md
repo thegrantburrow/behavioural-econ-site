@@ -6,7 +6,7 @@ Folder: https://drive.google.com/drive/folders/1J3Vn4LrnVHVOUgFLl1d2xpSW0kM--eom
 Search this file for an author, year, principle, or report name.
 Each row links to the Drive PDF.
 
-The Drive folder itself is still a flat list of 196 PDFs.
+The Drive folder itself is still a flat list. This index now includes the original 196 PDFs plus replacement full texts added on 2026-12-27.
 This index is the findable structure until those files can be moved into matching folders.
 
 ## 01 Principles
@@ -531,4 +531,26 @@ Replacement files were added to the same Drive folder on 2026-12-27. The origina
 - Thaler and Benartzi (2004): the original filename is the wrong paper. Use the file ending `full text replacement.pdf`.
 - Hyndman and Bisin (2026): use `Precommitment Devices (the Ulysses Contract) - Hyndman (2026) Replication of Procrastination Deadlines and Performance.pdf`.
 - Tversky and Kahneman (1974), Gollwitzer and Sheeran (2006), Karlsson, Loewenstein and Seppi (2009), Huber and Puto (1983), Haney, Banks and Zimbardo (1973), and Rauscher, Shaw and Ky (1993): use the replacement files whose titles say `full text` or `full text replacement`.
-- Still the wrong paper under the original filename: Watts (2018) marshmallow replication, the CHECC Drive file, Logg (2019), Lee (2025), and Lewis (2015).
+- Still the wrong paper under the original filename: Watts (2018) marshmallow replication, the CHECC Drive file, Logg (2019), Lee (2025), and Lewis (2015). Replacement notes for Watts 2018, Logg, Minson and Moore 2019, Lee 2025, the 2013 Lewis and Rao conference paper, and CHECC NBER 27913 were added to the same Drive folder.
+
+## Replacement full texts added 2026-12-27
+
+- [Anchoring - Tversky (1974) Judgment under Uncertainty Heuristics and Biases - full text replacement](https://drive.google.com/file/d/1LT-kbGUl5LiRTxsei-2kjpeAmzmf0HrR/view)
+- [Probability Weighting - Kahneman (1979) Prospect Theory An Analysis of Decision under Risk](https://drive.google.com/file/d/1JtVPs4eNVKapnpZ4fHnpG_tHgHp0d2nE/view)
+- [Smart Defaults (Save More Tomorrow) - Thaler (2004) Save More Tomorrow Using Behavioral Economics to Increase Employee Saving - full text replacement](https://drive.google.com/file/d/1_iGfI-oP1ZJqJ59g8df7RuBN71bvpI0A/view)
+- [Implementation Intentions (If-Then Planning) - Gollwitzer (2006) Implementation Intentions and Goal Achievement A Meta-Analysis of Effects and Processes - full text replacement](https://drive.google.com/file/d/1bGIpq2xE-tKt8E-emODvuWAMSHsQWT0I/view)
+- [Precommitment Devices (the Ulysses Contract) - Hyndman (2026) Replication of Procrastination Deadlines and Performance](https://drive.google.com/file/d/1iw3J_-N3Dx0GuYFado1yoBiXwA2OU74U/view)
+- [Biased Assimilation - Lord (1979) Biased Assimilation and Attitude Polarization - full text](https://drive.google.com/file/d/1P2tHdQMITraNYKq29lHVDqkRoMokpCfb/view)
+- [Small Sample Big Claim - Rauscher (1993) Music and Spatial Task Performance - full text replacement](https://drive.google.com/file/d/1EgbAt2IdeIbj8pLhvedFQjEo-J11unri/view)
+- [Similarity Effect - Huber (1983) Market Boundaries and Product Choice - full text replacement](https://drive.google.com/file/d/1nMQmdqwBKzh3T9lv87MS9XMdrmcLgWze/view)
+- [Ostrich Effect - Karlsson (2009) The Ostrich Effect Selective Attention to Information - full text replacement](https://drive.google.com/file/d/1Am3wmWrMLvnT2kD6w8-r8eOSQyG5fd28/view)
+- [Small Sample Big Claim - Haney (1973) Study of Prisoners and Guards in a Simulated Prison - full text part 1 of 2](https://drive.google.com/file/d/1cWEDJn3R9Rzza9xUmMgIsZWIq_F0gdky/view)
+- [Small Sample Big Claim - Haney (1973) Study of Prisoners and Guards in a Simulated Prison - full text part 2 of 2](https://drive.google.com/file/d/1jFvx_uCEKleW7XiT1hSb7_9S2awnwLdT/view)
+- [Curiosity Gap - Loewenstein (1994) The Psychology of Curiosity - full text part 1 of 2](https://drive.google.com/file/d/1iD2BEZP4_hoYZG7k9RVDRhjxtYryAsI3/view)
+- [Curiosity Gap - Loewenstein (1994) The Psychology of Curiosity - full text part 2 of 2](https://drive.google.com/file/d/1kj2Djgnrm_zWMuqWuv7Hli_a2W9g2bOb/view)
+
+- [Small Sample Big Claim - Watts (2018) Revisiting the Marshmallow Test - full text replacement](https://drive.google.com/file/d/1F83MzMVCC846mnPTwmchGN3Ec9maa5Y-/view)
+- [AI Over Trusted Then Under Trusted - Logg (2019) Algorithm Appreciation People Prefer Algorithmic to Human Judgment - full text replacement](https://drive.google.com/file/d/10y9lV4j0NTctlL2zEAsfTt82nPPrgEkf/view)
+- [AI Over Trusted Then Under Trusted - Lee (2025) The Impact of Generative AI on Critical Thinking - full text replacement](https://drive.google.com/file/d/1A6V_eYMaf3PXu1QSCJ44XP4FINg8RhXy/view)
+- [Not Testing Is Still A Bet - Lewis (2015) The Unfavorable Economics of Measuring the Returns to Advertising - full text replacement](https://drive.google.com/file/d/1WjJpMyGWITRD5wSBlGzwEpa11edmBq-I/view)
+- [Chef or the Ingredients - Fryer Levitt List Samek (2020) Introducing CogX CHECC preschool - full text replacement](https://drive.google.com/file/d/1gmYfDD61Xl43QWmLfhlElNZbIHtfdoM7/view)

@@ -12,7 +12,7 @@ Full catalog: `references/catalog.md` and `references/catalog.json`
 
 ## How the archive is organised
 
-The 196 PDFs are still stored as one flat list in Drive. This connection can read the public folder and add new files, but it cannot move the existing PDFs.
+The original 196 PDFs are still stored as one flat list in Drive, and replacement full texts have been added beside them. This connection can read the public folder and add new files, but it cannot move the existing PDFs.
 
 Until those files can be moved, use the index. It groups every paper the same way the site is organised:
 
